@@ -1,0 +1,51 @@
+site_name: 墨墨记忆卡使用手册
+site_description: 面向终端用户的墨墨记忆卡公开使用手册
+site_url: https://tutuji333.github.io/markji-manual/
+repo_url: https://github.com/tutuji333/markji-manual
+repo_name: markji-manual
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - 首页: index.md
+  - 快速开始: quick-start/index.md
+  - 安装与账号: install-account/index.md
+  - 学习与复习: study-review/index.md
+  - 创作与导入导出: creation-import/index.md
+  - 牌组与协作: decks-collaboration/index.md
+  - 搜索、同步与多端使用: search-sync-multi-device/index.md
+  - 专业版与权益说明: pro-membership/index.md
+  - FAQ: faq/index.md
+  - 故障排查: troubleshooting/index.md
+  - 版本更新: release-notes/index.md
+  - 术语与规则: glossary-rules/index.md
+  - 协作文档: collaboration/index.md
+  - 论坛与反馈: https://markji.discourse.group/
