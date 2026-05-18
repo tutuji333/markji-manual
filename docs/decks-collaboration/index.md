@@ -40,7 +40,7 @@
 
 - 只想开始学习牌组：优先看[快速开始](../quick-start/index.md)
 - 想确认分享、协作和收益：继续看本页
-- 遇到“搜不到牌组”或“收藏牌组消失”这类异常：同时看[故障排查](../troubleshooting/index.md)
+- 遇到“搜不到牌组”或“收藏牌组消失”这类异常：同时看[常见问答站的故障排查](https://tutuji333.github.io/markji-manual/faq/troubleshooting/)
 
 ## 本页后续需要补齐
 

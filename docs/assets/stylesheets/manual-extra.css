@@ -1,0 +1,130 @@
+:root {
+  --md-primary-fg-color: #f7f7f5;
+  --md-primary-fg-color--light: #ffffff;
+  --md-primary-fg-color--dark: #ecebe7;
+  --md-default-fg-color: #252525;
+  --md-default-fg-color--light: #5c5c5c;
+  --md-default-fg-color--lighter: #8e8e8e;
+  --md-default-bg-color: #fcfcfb;
+  --md-accent-fg-color: #2f5fa7;
+  --md-accent-fg-color--transparent: rgba(47, 95, 167, 0.12);
+  --md-typeset-a-color: #2f5fa7;
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-color: #252525;
+  --md-typeset-a-color: #2f5fa7;
+}
+
+body {
+  background: #fcfcfb;
+}
+
+.md-header {
+  color: #252525;
+  background: #f7f7f5;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+}
+
+.md-header__title,
+.md-tabs__link,
+.md-nav__title,
+.md-nav__item .md-nav__link,
+.md-search__input {
+  color: #252525;
+}
+
+.md-main {
+  background: #fcfcfb;
+}
+
+.md-sidebar {
+  background: #f7f7f5;
+}
+
+.md-sidebar__scrollwrap,
+.md-sidebar__inner,
+.md-nav {
+  background: #f7f7f5;
+}
+
+.md-content__inner {
+  max-width: 47rem;
+  margin: 0 auto;
+  padding-top: 2rem;
+}
+
+.md-typeset {
+  font-size: 0.84rem;
+  line-height: 1.75;
+}
+
+.md-typeset h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset h2 {
+  margin-top: 2.4rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  border-bottom: 1px solid #ecebe7;
+  padding-bottom: 0.45rem;
+}
+
+.md-typeset h3 {
+  margin-top: 1.6rem;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.md-typeset p,
+.md-typeset li {
+  color: #2f2f2f;
+}
+
+.md-typeset a {
+  text-underline-offset: 0.14em;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border: 1px solid #e4e2dc;
+  box-shadow: none;
+  background: #f7f7f5;
+}
+
+.md-typeset .admonition-title,
+.md-typeset summary {
+  background: #f0efe9;
+}
+
+.md-footer {
+  background: #f7f7f5;
+  color: #5c5c5c;
+}
+
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  border: 1px solid #e6e2da;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: none;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  border-color: #d6d0c5;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    width: 15rem;
+  }
+
+  .md-sidebar--secondary {
+    width: 13rem;
+  }
+}

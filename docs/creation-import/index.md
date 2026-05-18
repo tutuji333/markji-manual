@@ -61,7 +61,7 @@
 
 ## 导入失败先去哪里查
 
-- `apkg` 导入失败：先看[故障排查](../troubleshooting/index.md)
+- `apkg` 导入失败：先看[常见问答站的故障排查](https://tutuji333.github.io/markji-manual/faq/troubleshooting/)
 - 想确认支持哪些导入方式：继续看本页
 - 想问语法是否写对：后续会在本页补正式规则和示例
 

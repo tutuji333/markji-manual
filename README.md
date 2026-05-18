@@ -1,6 +1,6 @@
 # 墨墨记忆卡使用手册
 
-这是墨墨记忆卡使用手册的公开仓库。
+这是墨墨记忆卡文档体系的公开仓库。
 
 - 站点地址：`https://tutuji333.github.io/markji-manual/`
 - 仓库地址：`https://github.com/tutuji333/markji-manual`
@@ -9,18 +9,19 @@
 
 ## 这个仓库是做什么的
 
-- 给终端用户提供可搜索、可公开访问的使用手册
+- 给终端用户提供两套可公开访问的站点：
+  - 使用手册
+  - 常见问答
 - 给维护者提供一套稳定的文档协作和发布流程
 - 把论坛、需求文档、客服邮件中的稳定知识沉淀回手册
 
 ## 如果你只是想看手册
 
-直接访问文档站点即可：
+直接访问对应站点即可：
 
-- 首页：`/`
-- FAQ：`/faq/`
-- 故障排查：`/troubleshooting/`
-- 版本更新：`/release-notes/`
+- 使用手册：`/manual/`
+- 常见问答：`/faq/`
+- 根入口页：`/`
 
 ## 如果你想反馈问题
 
@@ -40,7 +41,8 @@
 
 ```powershell
 python -m pip install -r requirements-docs.txt
-python -m mkdocs serve
+python -m mkdocs serve -f mkdocs.yml
+python -m mkdocs serve -f mkdocs-faq.yml -a 127.0.0.1:8001
 ```
 
 ## 发布流程
