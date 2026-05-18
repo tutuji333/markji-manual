@@ -70,7 +70,7 @@
 - `认识 / 模糊 / 忘记 / 熟知` 到底该怎么选
 - 练习模式、今日回顾、提前复习的边界是什么
 
-这类短问题优先去看[常见问答站](https://tutuji333.github.io/markji-manual/faq/)，异常行为优先去看[常见问答站的故障排查](https://tutuji333.github.io/markji-manual/faq/troubleshooting/)。
+这类短问题优先去看[常见问答站](https://tutuji333.github.io/markji-faq/)，异常行为优先去看[常见问答站的故障排查](https://tutuji333.github.io/markji-faq/troubleshooting/)。
 
 ## 这页后续还要补什么
 

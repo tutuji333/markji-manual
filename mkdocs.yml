@@ -1,6 +1,6 @@
 site_name: 墨墨记忆卡使用手册
 site_description: 面向终端用户的墨墨记忆卡公开使用手册
-site_url: https://tutuji333.github.io/markji-manual/manual/
+site_url: https://tutuji333.github.io/markji-manual/
 repo_url: https://github.com/tutuji333/markji-manual
 repo_name: markji-manual
 edit_uri: edit/main/docs/
@@ -48,5 +48,5 @@ nav:
   - 版本更新: release-notes/index.md
   - 术语与规则: glossary-rules/index.md
   - 协作文档: collaboration/index.md
-  - 常见问答站: https://tutuji333.github.io/markji-manual/faq/
+  - 常见问答站: https://tutuji333.github.io/markji-faq/
   - 论坛与反馈: https://markji.discourse.group/

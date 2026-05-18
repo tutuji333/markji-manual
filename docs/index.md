@@ -7,7 +7,7 @@
 - 第一次使用时该从哪里开始
 - 学习、复习、创作和同步的基本路径
 - 功能变化应该去哪里看
-- 如果你想快速找问题答案，请直接去[常见问答站](https://tutuji333.github.io/markji-manual/faq/)
+- 如果你想快速找问题答案，请直接去[常见问答站](https://tutuji333.github.io/markji-faq/)
 
 ## 先从这四个入口开始
 
@@ -18,7 +18,7 @@
 
 ### 常见问答
 
-- [进入常见问答站](https://tutuji333.github.io/markji-manual/faq/)
+- [进入常见问答站](https://tutuji333.github.io/markji-faq/)
 
 ## 按任务查阅
 
@@ -28,7 +28,7 @@
 - 想整理牌组、分享或协作：看[牌组与协作](decks-collaboration/index.md)
 - 想换设备或确认同步规则：看[搜索、同步与多端使用](search-sync-multi-device/index.md)
 - 想确认会员、消耗和权益：看[专业版与权益说明](pro-membership/index.md)
-- 想快速查短问题或异常：去[常见问答站](https://tutuji333.github.io/markji-manual/faq/)
+- 想快速查短问题或异常：去[常见问答站](https://tutuji333.github.io/markji-faq/)
 
 ## 按平台查阅
 
@@ -48,7 +48,7 @@
 ## 稳定入口
 
 - 手册首页：本页
-- 常见问答：[FAQ / Getting Help](https://tutuji333.github.io/markji-manual/faq/)
+- 常见问答：[FAQ / Getting Help](https://tutuji333.github.io/markji-faq/)
 - 版本更新：[版本更新](release-notes/index.md)
 - GitHub 仓库：[markji-manual](https://github.com/tutuji333/markji-manual)
 - 论坛反馈：[墨墨记忆卡论坛](https://markji.discourse.group/)

@@ -25,7 +25,7 @@
 
 - 想知道专业版到底包含什么：先看本页
 - 想知道最近权益有没有变化：再看[版本更新](../release-notes/index.md)
-- 想问单个短问题，比如“终身会员如何升级”：也可以先看[常见问答站](https://tutuji333.github.io/markji-manual/faq/)
+- 想问单个短问题，比如“终身会员如何升级”：也可以先看[常见问答站](https://tutuji333.github.io/markji-faq/)
 
 ## 这页的写法原则
 

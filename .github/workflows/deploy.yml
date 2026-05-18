@@ -38,13 +38,7 @@ jobs:
           pip install -r requirements-docs.txt
 
       - name: Build manual site
-        run: mkdocs build --strict -f mkdocs.yml -d site/manual
-
-      - name: Build faq site
-        run: mkdocs build --strict -f mkdocs-faq.yml -d site/faq
-
-      - name: Build portal
-        run: python scripts/build_portal.py
+        run: mkdocs build --strict -f mkdocs.yml -d site
 
       - name: Upload pages artifact
         uses: actions/upload-pages-artifact@v3
